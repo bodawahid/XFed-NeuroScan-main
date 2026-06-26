@@ -1,12 +1,12 @@
-[submodule "core-api"]
-	path = core-api
-	url = https://github.com/Abdo5200/GradProjectBackend.git
-[submodule "ai-backend"]
-	path = ai-backend
-	url = https://github.com/Abdo5200/ModelBackend.git
-[submodule "frontend"]
-	path = frontend
-	url = https://github.com/Abdo5200/GradProjectFrontend.git
-[submodule "fl-server"]
-	path = fl-server
-	url = https://github.com/Abdo5200/Federated-Learning-Server.git
+[submodule "Federated-Learning-Server"]
+	path = Federated-Learning-Server
+	url = https://github.com/bodawahid/XFed-NeuroScan-Federated-Learning-Server
+[submodule "ModelBackend"]
+	path = ModelBackend
+	url = https://github.com/bodawahid/XFed-NeuroScan-Model-Backend
+[submodule "GradProjectFrontend-main"]
+	path = GradProjectFrontend-main
+	url = https://github.com/bodawahid/XFed-NeuroScan-GradProj-FrontEnd
+[submodule "GradProjectBackend-main"]
+	path = GradProjectBackend-main
+	url = https://github.com/bodawahid/XFed-NeuroScan-GradProj-Backend
