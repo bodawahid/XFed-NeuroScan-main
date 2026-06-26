@@ -20,10 +20,10 @@ This repo is a **Git submodule umbrella** — each service is tracked as a submo
 
 | Submodule     | Repository                                                                         | Tech                                           |
 | ------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------- |
-| `core-api/`   | [GradProjectBackend](https://github.com/Abdo5200/GradProjectBackend)               | Spring Boot 3.5 · Java 21 · PostgreSQL · Redis |
-| `ai-backend/` | [ModelBackend](https://github.com/Abdo5200/ModelBackend)                           | FastAPI · TensorFlow · PyTorch · YOLOv8 · RAG  |
-| `fl-server/`  | [Federated-Learning-Server](https://github.com/Abdo5200/Federated-Learning-Server) | Flower · FastAPI · CustomFedAvg                |
-| `frontend/`   | [GradProjectFrontend](https://github.com/Abdo5200/GradProjectFrontend)             | React 18 · Vite · TypeScript · SockJS/STOMP    |
+| `core-api/`   | [GradProjectBackend](https://github.com/bodawahid/XFed-NeuroScan-GradProj-Backend)               | Spring Boot 3.5 · Java 21 · PostgreSQL · Redis |
+| `ai-backend/` | [ModelBackend](https://github.com/bodawahid/XFed-NeuroScan-Model-Backend)                           | FastAPI · TensorFlow · PyTorch · YOLOv8 · RAG  |
+| `fl-server/`  | [Federated-Learning-Server](https://github.com/bodawahid/XFed-NeuroScan-Federated-Learning-Server) | Flower · FastAPI · CustomFedAvg                |
+| `frontend/`   | [GradProjectFrontend](https://github.com/bodawahid/XFed-NeuroScan-GradProj-FrontEnd)             | React 18 · Vite · TypeScript · SockJS/STOMP    |
 
 ---
 
@@ -56,7 +56,7 @@ This repo is a **Git submodule umbrella** — each service is tracked as a submo
 ### Clone with submodules
 
 ```bash
-git clone --recurse-submodules https://github.com/Abdo5200/XFed-NeuroScan.git
+git clone --recurse-submodules https://github.com/bodawahid/XFed-NeuroScan-main.git
 # or, after a plain clone:
 git submodule update --init --recursive
 ```
